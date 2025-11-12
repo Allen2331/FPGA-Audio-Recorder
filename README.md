@@ -1,0 +1,6 @@
+- Uses onboard PDM microphone (~2.4 MHz clock) of Nexys A7-100T
+- Converts from PDM to PCM using CIC Compiler IP (Cascaded-Integrator Comb Filter)
+- CIC Compiler includes decimation for downsampling
+- Stores microphone data in BRAM
+- Buttons for recording audio and playing audio
+- Outputs audio into mono audio jack (48 kHz if possible, may reduce if more time for audio recording is needed)
