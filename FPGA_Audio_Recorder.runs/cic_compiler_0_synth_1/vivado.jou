@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Tue Nov 11 22:57:59 2025
+# Process ID         : 20852
+# Current directory  : C:/Users/anguy/Vivado Projects/FPGA_Audio_Recorder/FPGA_Audio_Recorder.runs/cic_compiler_0_synth_1
+# Command line       : vivado.exe -log cic_compiler_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source cic_compiler_0.tcl
+# Log file           : C:/Users/anguy/Vivado Projects/FPGA_Audio_Recorder/FPGA_Audio_Recorder.runs/cic_compiler_0_synth_1/cic_compiler_0.vds
+# Journal file       : C:/Users/anguy/Vivado Projects/FPGA_Audio_Recorder/FPGA_Audio_Recorder.runs/cic_compiler_0_synth_1\vivado.jou
+# Running On         : aaa
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16995 MB
+# Swap memory        : 14495 MB
+# Total Virtual      : 31491 MB
+# Available Virtual  : 10254 MB
+#-----------------------------------------------------------
+source cic_compiler_0.tcl -notrace
