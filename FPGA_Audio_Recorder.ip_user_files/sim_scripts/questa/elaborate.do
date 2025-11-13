@@ -1,0 +1,1 @@
+vopt -l elaborate.log +acc=npr -suppress 10016  -L xil_defaultlib -L xbip_utils_v3_0_14 -L axi_utils_v2_0_10 -L cic_compiler_v4_0_20 -L unisims_ver -L unimacro_ver -L secureip -work xil_defaultlib xil_defaultlib.pdm_pcm_signal xil_defaultlib.glbl -o pdm_pcm_signal_opt
